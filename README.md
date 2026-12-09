@@ -1,12 +1,13 @@
-# Impact of Social Media on Life: Analysis & Prediction
+# Impact of Social Media on Life
 
-DATA602 final project, Fall 2026. Jyoti D Rozario and Claude Belizaire.
+DATA602 Final Project, Fall 2026
+Jyoti D Rozario and Claude Belizaire
 
-Can a student's daily habits predict if social media has a Negative, Neutral or Beneficial impact on them? We use the [Impact of Social Media on Life](https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life) dataset from Kaggle.
+We look at whether students' daily habits can predict if social media is having a Negative, Neutral or Beneficial impact on them.
 
-The full tutorial is in `social_media_impact.ipynb`.
+**Data:** [Impact of Social Media on Life](https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life) on Kaggle
 
-To run it:
+## Run it
 
 ```bash
 pip install -r requirements.txt
