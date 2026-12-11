@@ -7,6 +7,8 @@ We look at whether students' daily habits can predict if social media is having 
 
 **Data:** [Impact of Social Media on Life](https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life) on Kaggle
 
+**Tutorial:** https://claudesaul.github.io/602-Project/
+
 ## Run it
 
 ```bash
